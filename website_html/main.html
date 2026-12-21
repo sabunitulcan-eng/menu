@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú</title>
+  <style>
+    :root {
+      --bg: #FFF9F3;
+      --card: #F5ECE2;
+      --text: #3A2218;
+      --muted: #7A5847;
+      --accent: #ED8C53;
+      --border: #E4D2C1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      padding: 40px 20px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .name {
+      font-weight: 600;
+    }
+
+    .desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <h2>Mini Bandejas</h2>
+      <ul>
+        <li>
+          <div>
+            <div class="name">Marea</div>
+            <div class="desc">Papas rústicas con deditos de pescado frito, salsa blanca y limón.</div>
+          </div>
+          <div class="price">$2.50</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Volcán</div>
+            <div class="desc">Papas rústicas con pollo frito crocante, salsa roja picante y ají rojo.</div>
+          </div>
+          <div class="price">$2.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Parmesano</div>
+            <div class="desc">Papas rústicas cubiertas con queso parmesano rallado al momento.</div>
+          </div>
+          <div class="price">$2.00</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Jugosa</div>
+            <div class="desc">Papas rústicas con carne molida al jugo.</div>
+          </div>
+          <div class="price">$2.25</div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Postres</h2>
+      <ul>
+        <li>
+          <div>
+            <div class="name">Fresas con Crema</div>
+            <div class="desc">Fresas rojas en trozos con crema blanca espesa y crema batida.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Durazno con Crema</div>
+            <div class="desc">Duraznos amarillos en trozos con crema blanca y crema batida.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Mango con Crema</div>
+            <div class="desc">Mango amarillo en cubitos con crema blanca y crema batida.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Sabuni Mango Bravo</div>
+            <div class="desc">Mango amarillo en cubitos con jugo de limón, pimienta negra molida y Tajín espolvoreado.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Mini Batidos</h2>
+      <ul>
+        <li>
+          <div>
+            <div class="name">Rosada</div>
+            <div class="desc">Batido de fresa cremoso.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Dorado</div>
+            <div class="desc">Batido de mango dulce.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Noche</div>
+            <div class="desc">Batido de mora intenso.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Poderoso</div>
+            <div class="desc">Batido de banano cremoso.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Soleada</div>
+            <div class="desc">Batido de papaya tropical.</div>
+          </div>
+          <div class="price">$1.25</div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Bowls</h2>
+      <ul>
+        <li>
+          <div>
+            <div class="name">Marea</div>
+            <div class="desc">Papas rústicas con deditos de pescado frito, salsa blanca y limón.</div>
+          </div>
+          <div class="price">$4.50</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Volcán</div>
+            <div class="desc">Papas rústicas con pollo frito crocante, salsa roja picante y ají rojo.</div>
+          </div>
+          <div class="price">$4.00</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Parmesano</div>
+            <div class="desc">Papas rústicas cubiertas con queso parmesano rallado al momento.</div>
+          </div>
+          <div class="price">$3.50</div>
+        </li>
+        <li>
+          <div>
+            <div class="name">Jugosa</div>
+            <div class="desc">Papas rústicas con carne molida al jugo.</div>
+          </div>
+          <div class="price">$3.75</div>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
+```[cite: 8, 9, 10, 11]
